@@ -1,0 +1,27 @@
+# YOLOv8模型（自动下载）
+yolov8n.pt
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# OpenCV
+*.mp4
+*.avi
+*.mov
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
